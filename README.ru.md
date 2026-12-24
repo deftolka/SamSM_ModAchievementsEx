@@ -45,4 +45,4 @@
 - Сканирование сигнатур: learn_more
 - Авторы и участники [SafetyHook](https://github.com/cursey/safetyhook) и [Zydis](https://github.com/zyantific/zydis)
 - Croteam и Timelock Studio за Serious Sam: Siberian Mayhem
-- Главный инженер (в основном номинально): ChatGPT (OpenAI)
+- Главный инженер: ChatGPT (OpenAI)
