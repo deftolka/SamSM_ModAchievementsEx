@@ -35,7 +35,7 @@
 
 ## Сборка
 
-Для сборки `SamCollection_ModAchievementsEx.sln` в `Release|x64` необходимы Visual Studio/MSVC v145, MSBuild, Windows SDK и Steamworks SDK. Заголовки Steamworks и `steam_api64.lib` нужно получить отдельно у Valve; пути и команды приведены в README архива исходников.
+Для сборки `SamCollection_ModAchievementsEx.sln` в `Release|x64` необходимы Visual Studio/MSVC v145, MSBuild, Windows SDK и Steamworks SDK. Получите Steamworks SDK отдельно у Valve. Заголовки разместите в `dll/thirdparty/steamworks/steam`, а `steam_api64.lib` — в `dll/thirdparty/steamworks`. В Developer Command Prompt для Visual Studio выполните `MSBuild.exe SamCollection_ModAchievementsEx.sln -p:Configuration=Release -p:Platform=x64`.
 
 ## Благодарности
 
