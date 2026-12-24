@@ -35,7 +35,7 @@ The release has no diagnostic HTTP bridge. An optional developer build exists se
 
 ## Building
 
-Build `SamCollection_ModAchievementsEx.sln` for `Release|x64` with Visual Studio/MSVC v145, MSBuild, Windows SDK and Steamworks SDK. Obtain the Steamworks headers and `steam_api64.lib` separately from Valve; see the source archive README for paths and build commands.
+Build `SamCollection_ModAchievementsEx.sln` for `Release|x64` with Visual Studio/MSVC v145, MSBuild, Windows SDK and Steamworks SDK. Obtain the Steamworks SDK separately from Valve. Place its headers under `dll/thirdparty/steamworks/steam` and `steam_api64.lib` under `dll/thirdparty/steamworks`. In a Visual Studio Developer Command Prompt run `MSBuild.exe SamCollection_ModAchievementsEx.sln -p:Configuration=Release -p:Platform=x64`.
 
 ## Credits
 
