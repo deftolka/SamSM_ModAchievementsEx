@@ -6,7 +6,7 @@
 
 ## Как использовать
 
-Скачайте нужный лаунчер из [downloads](downloads/) и поместите его в папку игры `Bin\x64`:
+Скачайте нужный лаунчер из [releases](https://github.com/deftolka/SamSM_ModAchievementsEx/releases/tag/v1) и поместите его в папку игры `Bin\x64`:
 
 - **SamSM_Unrestricted_ModAchievementsEx.exe** — игра с модами Workshop и достижениями Steam; возвращает экран **Прочее → Достижения**.
 - **SamSM_ModAchievementsEx.exe** — обычная версия игры с поддержкой достижений при использовании встроенных читов.
