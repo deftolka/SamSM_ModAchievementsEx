@@ -6,7 +6,7 @@ A fork of [SamCollection_ModAchievementsEx](https://github.com/flashintv/SamColl
 
 ## How to use
 
-Download the launcher you want from [downloads](downloads/) and place it in the game's `Bin\x64` folder:
+Download the launcher you want from [releases](releases/tag/v1) and place it in the game's `Bin\x64` folder:
 
 - **SamSM_Unrestricted_ModAchievementsEx.exe** — play with Workshop mods and Steam achievements; restores the in-game **Extras → Achievements** screen.
 - **SamSM_ModAchievementsEx.exe** — play the standard game with achievement support when using built-in cheats.
