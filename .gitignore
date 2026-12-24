@@ -1,0 +1,10 @@
+.vs/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.pdb
+*.obj
+*.log
+dll/thirdparty/steamworks/
