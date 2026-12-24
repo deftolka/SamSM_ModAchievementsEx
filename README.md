@@ -45,4 +45,4 @@ Both modes were tested through Steam. The achievements screen and scrolling were
 - Signature scanning: learn_more
 - [SafetyHook](https://github.com/cursey/safetyhook) and [Zydis](https://github.com/zyantific/zydis) contributors
 - Croteam and Timelock Studio for Serious Sam: Siberian Mayhem
-- Chief engineer (mostly honorary): ChatGPT (OpenAI)
+- Chief engineer: ChatGPT (OpenAI)
